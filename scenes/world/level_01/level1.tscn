@@ -1,0 +1,343 @@
+[gd_scene load_steps=20 format=3 uid="uid://dt41a0ugi3ov1"]
+
+[ext_resource type="PackedScene" uid="uid://d23vsyyr33fhf" path="res://scenes/world/level_01/tilemap.tscn" id="1_8ec5m"]
+[ext_resource type="PackedScene" uid="uid://bdcsid57myu5j" path="res://scenes/world/level_01/enemies/spikes.tscn" id="3_pkrwc"]
+[ext_resource type="PackedScene" uid="uid://r1evoenpgf7k" path="res://scenes/world/level_01/shared/mossy_decorations&hazards.tscn" id="4_1ygdh"]
+[ext_resource type="Texture2D" uid="uid://bxnyoc7yuakli" path="res://Assets/Mossy Tileset/Mossy - BackgroundDecoration.png" id="4_kt46j"]
+[ext_resource type="PackedScene" uid="uid://b3xh5brs8sia6" path="res://scenes/world/level_01/shared/blue_flower_1.tscn" id="4_tv4of"]
+[ext_resource type="Texture2D" uid="uid://c02vmh350h8uw" path="res://Assets/Mossy Tileset/Mossy - Hanging Plants.png" id="5_r85j1"]
+[ext_resource type="PackedScene" uid="uid://cdw6bcbgiowk6" path="res://scenes/world/level_01/shared/blue_flower_2.tscn" id="5_xmajs"]
+[ext_resource type="PackedScene" uid="uid://ccsxfqai5nj6i" path="res://scenes/world/level_01/shared/plant_3.tscn" id="6_q2kgj"]
+[ext_resource type="PackedScene" uid="uid://curafjs78h6km" path="res://scenes/world/level_01/shared/plant_2.tscn" id="7_6602v"]
+[ext_resource type="PackedScene" uid="uid://ujjkmxtlm85t" path="res://scenes/characters/player/Player.tscn" id="7_r85j1"]
+[ext_resource type="PackedScene" uid="uid://btl7oabs834l6" path="res://scenes/world/level_01/shared/plant_5.tscn" id="8_x6jrt"]
+[ext_resource type="PackedScene" uid="uid://cse6b2bc4ohlj" path="res://scenes/world/level_01/shared/mossy_mossy_hills_2.tscn" id="9_x6jrt"]
+[ext_resource type="PackedScene" uid="uid://37u7oxtsydi6" path="res://scenes/world/level_01/shared/mossy_mossy_hills.tscn" id="10_1ygdh"]
+[ext_resource type="PackedScene" uid="uid://dvh6sphveefw2" path="res://scenes/world/level_01/enemies/slime_orange.tscn" id="11_ylomy"]
+[ext_resource type="PackedScene" uid="uid://boo7etl7at7xh" path="res://scenes/world/level_01/shared/plant_7.tscn" id="12_jicon"]
+[ext_resource type="PackedScene" uid="uid://kiqcvqf18f3r" path="res://scenes/world/level_01/enemies/slime_green.tscn" id="12_kt46j"]
+[ext_resource type="AudioStream" uid="uid://c3kus4v8te1qj" path="res://Assets/sounds/Adventure2.wav" id="17_jicon"]
+
+[sub_resource type="Gradient" id="Gradient_r85j1"]
+offsets = PackedFloat32Array(0, 0.61044174)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_jicon"]
+gradient = SubResource("Gradient_r85j1")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[node name="Main" type="Node2D"]
+
+[node name="lights" type="Node" parent="."]
+
+[node name="PointLight2D" type="PointLight2D" parent="lights"]
+position = Vector2(304, 208.99998)
+scale = Vector2(1.6514913, 1.6514913)
+color = Color(0, 0.64705884, 1, 1)
+energy = 2.38
+texture = SubResource("GradientTexture2D_jicon")
+
+[node name="PointLight2D2" type="PointLight2D" parent="lights"]
+position = Vector2(356, 197)
+scale = Vector2(1.6514913, 1.6514913)
+color = Color(0, 0.64705884, 1, 1)
+energy = 2.38
+texture = SubResource("GradientTexture2D_jicon")
+
+[node name="PointLight2D3" type="PointLight2D" parent="lights"]
+position = Vector2(-24, 168)
+scale = Vector2(0.7334019, 0.7334019)
+color = Color(0, 0.64705884, 1, 1)
+energy = 2.38
+texture = SubResource("GradientTexture2D_jicon")
+
+[node name="PointLight2D4" type="PointLight2D" parent="lights"]
+position = Vector2(1.9073486e-06, 189)
+scale = Vector2(0.92091095, 0.92091095)
+color = Color(0, 0.64705884, 1, 1)
+energy = 2.38
+texture = SubResource("GradientTexture2D_jicon")
+
+[node name="PointLight2D5" type="PointLight2D" parent="lights"]
+position = Vector2(918.99994, 262)
+scale = Vector2(2.2764227, 2.2764227)
+color = Color(0, 0.64705884, 1, 1)
+energy = 2.38
+texture = SubResource("GradientTexture2D_jicon")
+
+[node name="DirectionalLight2D" type="DirectionalLight2D" parent="lights"]
+color = Color(0.3427995, 0.86901903, 1, 1)
+energy = 0.35
+blend_mode = 2
+
+[node name="Tilemap" parent="." instance=ExtResource("1_8ec5m")]
+
+[node name="Player" parent="." instance=ExtResource("7_r85j1")]
+position = Vector2(1178.9999, 269)
+
+[node name="spikes" type="Node" parent="."]
+
+[node name="spikes" type="Node" parent="spikes"]
+
+[node name="Spikes" parent="spikes/spikes" instance=ExtResource("3_pkrwc")]
+position = Vector2(956, 343)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes2" parent="spikes/spikes" instance=ExtResource("3_pkrwc")]
+position = Vector2(1031, 342.99997)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes3" parent="spikes/spikes" instance=ExtResource("3_pkrwc")]
+position = Vector2(1096, 343)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="spikes7" type="Node" parent="spikes"]
+
+[node name="Spikes" parent="spikes/spikes7" instance=ExtResource("3_pkrwc")]
+position = Vector2(1359.3435, -80.824036)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes2" parent="spikes/spikes7" instance=ExtResource("3_pkrwc")]
+position = Vector2(1434.3435, -80.824066)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes3" parent="spikes/spikes7" instance=ExtResource("3_pkrwc")]
+position = Vector2(1499.3435, -80.824036)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="spikes2" type="Node" parent="spikes"]
+
+[node name="Spikes" parent="spikes/spikes2" instance=ExtResource("3_pkrwc")]
+position = Vector2(2595.3435, 386.17596)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes2" parent="spikes/spikes2" instance=ExtResource("3_pkrwc")]
+position = Vector2(2670.3435, 386.17593)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes3" parent="spikes/spikes2" instance=ExtResource("3_pkrwc")]
+position = Vector2(2735.3435, 386.17596)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="spikes5" type="Node" parent="spikes"]
+
+[node name="Spikes" parent="spikes/spikes5" instance=ExtResource("3_pkrwc")]
+position = Vector2(2244, 1404)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes4" parent="spikes/spikes5" instance=ExtResource("3_pkrwc")]
+position = Vector2(2182, 1406)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes2" parent="spikes/spikes5" instance=ExtResource("3_pkrwc")]
+position = Vector2(2326.9998, 1405.9999)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes3" parent="spikes/spikes5" instance=ExtResource("3_pkrwc")]
+position = Vector2(2418, 1410)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="spikes6" type="Node" parent="spikes"]
+
+[node name="Spikes" parent="spikes/spikes6" instance=ExtResource("3_pkrwc")]
+position = Vector2(1191.3435, 1403.1759)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes4" parent="spikes/spikes6" instance=ExtResource("3_pkrwc")]
+position = Vector2(1129.3435, 1405.1759)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes2" parent="spikes/spikes6" instance=ExtResource("3_pkrwc")]
+position = Vector2(1274.3433, 1405.1758)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes3" parent="spikes/spikes6" instance=ExtResource("3_pkrwc")]
+position = Vector2(1365.3435, 1409.1759)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes5" parent="spikes/spikes6" instance=ExtResource("3_pkrwc")]
+position = Vector2(1476, 1410.9999)
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="spikes3" type="Node" parent="spikes"]
+
+[node name="Spikes" parent="spikes/spikes3" instance=ExtResource("3_pkrwc")]
+position = Vector2(3022.0002, 911.99994)
+rotation = 1.5707941
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes2" parent="spikes/spikes3" instance=ExtResource("3_pkrwc")]
+position = Vector2(3023.9998, 994.99994)
+rotation = 1.5707941
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes3" parent="spikes/spikes3" instance=ExtResource("3_pkrwc")]
+position = Vector2(3022.0002, 1065.9999)
+rotation = 1.5707941
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes4" parent="spikes" instance=ExtResource("3_pkrwc")]
+position = Vector2(2421, 349.99988)
+rotation = 1.1016603
+scale = Vector2(0.05902159, 0.05902159)
+
+[node name="spikes4" type="Node" parent="spikes"]
+
+[node name="Spikes" parent="spikes/spikes4" instance=ExtResource("3_pkrwc")]
+position = Vector2(3223.176, 908.34357)
+rotation = 1.5707941
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes2" parent="spikes/spikes4" instance=ExtResource("3_pkrwc")]
+position = Vector2(3225.1755, 991.34357)
+rotation = 1.5707941
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes3" parent="spikes/spikes4" instance=ExtResource("3_pkrwc")]
+position = Vector2(3223.176, 1062.3435)
+rotation = 1.5707941
+scale = Vector2(0.0832341, 0.0832341)
+
+[node name="Spikes" parent="spikes" instance=ExtResource("3_pkrwc")]
+z_index = 5
+position = Vector2(-24.000015, 281)
+rotation = 0.71171707
+scale = Vector2(0.08318378, 0.08318378)
+
+[node name="labels" type="Node" parent="."]
+
+[node name="Label" type="Label" parent="labels"]
+offset_left = 458.0
+offset_top = 218.0
+offset_right = 751.0
+offset_bottom = 241.0
+text = "Press space to jump and shift to dash."
+
+[node name="Label2" type="Label" parent="labels"]
+z_index = 1
+offset_left = 1217.0
+offset_top = 169.0
+offset_right = 1485.0
+offset_bottom = 192.0
+text = "Press space twice for double jump."
+
+[node name="Label3" type="Label" parent="labels"]
+offset_left = 2138.0
+offset_top = 53.0
+offset_right = 2406.0
+offset_bottom = 76.0
+text = "Good luck with parkour lol"
+
+[node name="Label4" type="Label" parent="labels"]
+offset_left = 3513.0
+offset_top = -42.0
+offset_right = 3781.0
+offset_bottom = -19.0
+text = "Next area ahead but dev was lazy"
+
+[node name="Label5" type="Label" parent="labels"]
+offset_left = 1715.0
+offset_top = 1193.0
+offset_right = 1983.0
+offset_bottom = 1216.0
+text = "Same here as well lol"
+
+[node name="bg items" type="Node" parent="."]
+
+[node name="MossyBackgroundDecoration" type="Sprite2D" parent="bg items"]
+position = Vector2(367, -47)
+rotation = 3.1415882
+scale = Vector2(0.3080679, 0.3080679)
+texture = ExtResource("4_kt46j")
+region_enabled = true
+region_rect = Rect2(2389.1719, 1244.0513, 1687.2588, 1098.8618)
+
+[node name="MossyHangingPlants" type="Sprite2D" parent="bg items"]
+position = Vector2(27.00003, -12.999996)
+scale = Vector2(0.20847946, 0.20847946)
+texture = ExtResource("5_r85j1")
+region_enabled = true
+region_rect = Rect2(0, 1353.7312, 646.0713, 1594.2688)
+
+[node name="MossyHangingPlants2" type="Sprite2D" parent="bg items"]
+z_index = 2
+position = Vector2(529, -62.999996)
+scale = Vector2(0.20847946, 0.20847946)
+texture = ExtResource("5_r85j1")
+region_enabled = true
+region_rect = Rect2(57.685547, 76.513245, 477.04126, 1259.8787)
+
+[node name="MossyDecorations&hazards" parent="bg items" instance=ExtResource("4_1ygdh")]
+position = Vector2(243, 203)
+
+[node name="MossyDecorations&hazards2" parent="bg items" instance=ExtResource("4_1ygdh")]
+position = Vector2(742, 159)
+region_rect = Rect2(2760.1326, -149.56943, 1323.8469, 1101.3037)
+
+[node name="MossyDecorations&hazards3" parent="bg items" instance=ExtResource("4_1ygdh")]
+position = Vector2(1332, 240)
+region_rect = Rect2(1554.8755, 329.24783, 1242.8184, 614.50476)
+
+[node name="BlueFlower1" parent="bg items" instance=ExtResource("4_tv4of")]
+position = Vector2(328, 243)
+
+[node name="BlueFlower3" parent="bg items" instance=ExtResource("4_tv4of")]
+position = Vector2(907.00006, 284.00003)
+rotation = 1.0717565
+scale = Vector2(0.15131119, 0.15131119)
+
+[node name="BlueFlower2" parent="bg items" instance=ExtResource("5_xmajs")]
+position = Vector2(365, 238.99998)
+rotation = 0.43618134
+
+[node name="Plant_3" parent="bg items" instance=ExtResource("6_q2kgj")]
+position = Vector2(467.00003, 278)
+
+[node name="Plant_2" parent="bg items" instance=ExtResource("7_6602v")]
+position = Vector2(40, 280.00003)
+
+[node name="Plant_5" parent="bg items" instance=ExtResource("8_x6jrt")]
+position = Vector2(191, 235)
+scale = Vector2(0.39227736, 0.39227736)
+
+[node name="Plant_7" parent="bg items" instance=ExtResource("12_jicon")]
+position = Vector2(276, 285)
+
+[node name="Plant_4" parent="bg items" instance=ExtResource("7_6602v")]
+position = Vector2(791, 285.00003)
+
+[node name="BlueFlower4" parent="bg items" instance=ExtResource("4_tv4of")]
+position = Vector2(-22, 206)
+rotation = 1.5707941
+scale = Vector2(0.1321708, 0.1321708)
+
+[node name="BlueFlower5" parent="bg items" instance=ExtResource("5_xmajs")]
+position = Vector2(-38, 191)
+rotation = 1.308995
+scale = Vector2(0.12739892, 0.12739892)
+
+[node name="hills" type="Node" parent="."]
+
+[node name="MossyMossyHills2" parent="hills" instance=ExtResource("9_x6jrt")]
+position = Vector2(733, 336)
+
+[node name="MossyMossyHills" parent="hills" instance=ExtResource("10_1ygdh")]
+position = Vector2(213, 337)
+
+[node name="slimes" type="Node" parent="."]
+
+[node name="Slime_Orange" parent="slimes" instance=ExtResource("11_ylomy")]
+z_index = 1
+position = Vector2(1255, 306)
+
+[node name="Slime_Green" parent="slimes" instance=ExtResource("12_kt46j")]
+position = Vector2(1965, 150)
+
+[node name="Slime_Green2" parent="slimes" instance=ExtResource("12_kt46j")]
+position = Vector2(3250, -52)
+rotation = -3.1415882
+
+[node name="Adventure2" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("17_jicon")
+autoplay = true

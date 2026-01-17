@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://bdcsid57myu5j"]
+
+[ext_resource type="Texture2D" uid="uid://bvxrd3nvcgepc" path="res://Assets/Mossy Tileset/Mossy - Decorations&Hazards.png" id="1_siju4"]
+[ext_resource type="PackedScene" uid="uid://7k25xb1vf0wt" path="res://scenes/shared/killzone.tscn" id="2_grf7b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_je6yv"]
+size = Vector2(1460.0002, 440.00006)
+
+[node name="Spikes" type="Sprite2D"]
+texture = ExtResource("1_siju4")
+region_enabled = true
+region_rect = Rect2(112.58893, 956.81824, 1474.2949, 653.00085)
+
+[node name="Killzone" parent="." instance=ExtResource("2_grf7b")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone"]
+position = Vector2(9.999966, 3.814695e-05)
+scale = Vector2(0.99999964, 0.99999964)
+shape = SubResource("RectangleShape2D_je6yv")

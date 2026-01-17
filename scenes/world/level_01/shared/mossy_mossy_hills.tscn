@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://37u7oxtsydi6"]
+
+[ext_resource type="Texture2D" uid="uid://dy4r8ytgoko3q" path="res://Assets/Mossy Tileset/Mossy - MossyHills.png" id="1_0b2jn"]
+
+[node name="MossyMossyHills" type="Sprite2D"]
+z_index = 6
+scale = Vector2(0.14000118, 0.14000118)
+texture = ExtResource("1_0b2jn")
+region_enabled = true
+region_rect = Rect2(0, 1486.9895, 1420.8224, 561.0105)

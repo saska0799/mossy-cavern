@@ -1,0 +1,97 @@
+[gd_scene load_steps=22 format=3 uid="uid://dcyllqnoonolc"]
+
+[ext_resource type="Texture2D" uid="uid://dog5mtxp5stuq" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00000.png" id="1_c5cff"]
+[ext_resource type="Texture2D" uid="uid://c5bl40i3cd3xl" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00001.png" id="2_tbb3p"]
+[ext_resource type="Texture2D" uid="uid://bh7px7fncvn88" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00002.png" id="3_yd14r"]
+[ext_resource type="Texture2D" uid="uid://yj2qsydqe5ot" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00003.png" id="4_o1vci"]
+[ext_resource type="Texture2D" uid="uid://bipfscq75qukj" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00004.png" id="5_gntnu"]
+[ext_resource type="Texture2D" uid="uid://ubbbj4ph8tqw" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00005.png" id="6_xyr20"]
+[ext_resource type="Texture2D" uid="uid://cdsso5ibeaah" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00006.png" id="7_s8oxr"]
+[ext_resource type="Texture2D" uid="uid://djmitl6itmyd0" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00007.png" id="8_uhkc2"]
+[ext_resource type="Texture2D" uid="uid://etl3cokdo3fr" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00008.png" id="9_ubvnd"]
+[ext_resource type="Texture2D" uid="uid://cm3xpbqlk5c0g" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00009.png" id="10_055qm"]
+[ext_resource type="Texture2D" uid="uid://cepbern42jqiq" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00010.png" id="11_2lelt"]
+[ext_resource type="Texture2D" uid="uid://5di5pjn2bykx" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00011.png" id="12_3s68j"]
+[ext_resource type="Texture2D" uid="uid://c86c3jkxwypg1" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00012.png" id="13_cnm1q"]
+[ext_resource type="Texture2D" uid="uid://k2nktmc1ba3r" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00013.png" id="14_ndom3"]
+[ext_resource type="Texture2D" uid="uid://ckplhdme3jvyy" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00014.png" id="15_ujud6"]
+[ext_resource type="Texture2D" uid="uid://cl6voqgvxw6i" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00015.png" id="16_2uqmj"]
+[ext_resource type="Texture2D" uid="uid://mysdmqlbph16" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00016.png" id="17_hrgyn"]
+[ext_resource type="Texture2D" uid="uid://bwxououse1thh" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00017.png" id="18_6efgl"]
+[ext_resource type="Texture2D" uid="uid://camok1hlv7ysb" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00018.png" id="19_g6i6p"]
+[ext_resource type="Texture2D" uid="uid://cxx1rb6lm60dl" path="res://Assets/Plant Animations/PlantJump/JumpPlant_00019.png" id="20_cyjmh"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nmi36"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_c5cff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tbb3p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_yd14r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_o1vci")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_gntnu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xyr20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_s8oxr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_uhkc2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ubvnd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_055qm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_2lelt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_3s68j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_cnm1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ndom3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ujud6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2uqmj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_hrgyn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_6efgl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_g6i6p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_cyjmh")
+}],
+"loop": true,
+"name": &"new_animation",
+"speed": 20.0
+}]
+
+[node name="Plant_jump_1" type="AnimatedSprite2D"]
+scale = Vector2(0.21063006, 0.21063006)
+sprite_frames = SubResource("SpriteFrames_nmi36")
+animation = &"new_animation"
+autoplay = "new_animation"
+frame_progress = 0.38414973
